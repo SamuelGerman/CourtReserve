@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CourtReserve.Application/CourtReserve.Application.csproj" />
+    <Project Path="src/CourtReserve.Domain/CourtReserve.Domain.csproj" />
+    <Project Path="src/CourtReserve.Infrastructure/CourtReserve.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/CourtReserve.API/">
+    <Project Path="src/CourtReserve.API/CourtReserve.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CourtReserve.IntegrationTests/CourtReserve.IntegrationTests.csproj" />
+    <Project Path="tests/CourtReserve.UnitTests/CourtReserve.UnitTests.csproj" />
+  </Folder>
+</Solution>
